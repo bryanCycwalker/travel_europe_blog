@@ -1,0 +1,55 @@
+# Europe Solo (https://europesolo.com/) robots.txt
+# 開放所有傳統搜尋引擎與 AI 搜尋引擎索引與即時檢索
+
+# 1. 預設開放所有一般爬蟲
+User-agent: *
+Allow: /
+
+# 2. 明確歡迎 Google 搜尋與 Gemini 生態系
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Google-Agent
+Allow: /
+
+# 3. 明確歡迎 OpenAI (ChatGPT 搜尋與即時檢索)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# 4. 明確歡迎 Perplexity 與 Anthropic (Claude) 搜尋與檢索
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# 5. 其他主流搜尋與 AI 代理 (Bing / Apple / Meta)
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# 網站地圖位置
+Sitemap: https://europesolo.com/sitemap.xml
